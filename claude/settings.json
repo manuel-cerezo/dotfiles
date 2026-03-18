@@ -1,0 +1,7 @@
+{
+  "enabledPlugins": {
+    "obsidian@obsidian-skills": true,
+    "supabase@claude-plugins-official": true,
+    "vercel@claude-plugins-official": true
+  }
+}
